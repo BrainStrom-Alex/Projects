@@ -34,6 +34,45 @@ h3{
 h1{
     color: #ff4d00;
     font-weight:bold;
-    font-size:50px;
+    font-size:40px;
     font-family: "Times New Roman", Times, serif;
+}
+
+#social{
+    padding-top:20px;
+    padding-left:100px;
+}
+.social-container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.social-icon {
+    display: block;
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    mask: var(--icon) center / contain no-repeat;
+    -webkit-mask: var(--icon) center / contain no-repeat;
+}
+.Style1{
+    color: white;
+    font-weight: normal;
+    font-size:70px;
+    font-family: 'Bungee', sans-serif;
+}
+
+.Style2{
+    color: #ff4d00;
+    font-family: 'Bungee Outline', sans-serif;
+    font-weight: bold;
+    font-size: 75px;
+}
+
+.Style3{
+    color: white;
+    font-weight: normal;
+    font-size:70px;
+    font-family: 'Bungee', sans-serif;
 }
