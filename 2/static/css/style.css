@@ -1,0 +1,39 @@
+html, body {
+    min-height: 100%;
+    margin: 0;
+}
+
+body{
+    background-image: url("/static/assets/Baground.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.img_logo{
+    height:90px;
+    width:95px;
+}
+h2{
+    color:white;
+    font-weight:bold;
+    font-size:20px;
+    font-family:sans-serif;
+}
+
+h3{
+    color:white;
+    font-size:15px;
+    font-family:sans-serif;
+}
+#name{
+    padding-top:100px;
+}
+
+h1{
+    color: #ff4d00;
+    font-weight:bold;
+    font-size:50px;
+    font-family: "Times New Roman", Times, serif;
+}
