@@ -1,0 +1,98 @@
+body {
+    background-image: url("/static/assets/Cat.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.company{
+    color: #ff4d00;
+    font-weight: bold;
+    font-size: 20px;
+    font-family: Montserrat;
+}
+
+#heading-row{
+    padding: 20px 20px;
+    column-gap: 400px;
+}
+
+.heading{
+    color: #cac6c0;
+    font-weight: bold;
+    font-size: 20px;
+    font-family: Montserrat;
+}
+
+#row1{
+   padding: 5px 20px;
+}
+
+.my-list{
+   color: #cac6c0;
+    font-weight: bold;
+    font-size: 20px;
+    font-family: Montserrat;
+}
+
+#text-row{
+    padding: 5px 20px;
+}
+
+.add-btn {
+    background-color: #ff4d00;
+    color: white;
+    border: none;
+    padding: 4px 9px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: Montserrat
+}
+
+/* When hovering */
+.add-btn:hover {
+    background-color: #cc3d00;
+}
+
+input::placeholder {
+    color: white;
+    font-family: Montserrat
+}
+
+input {
+    background-color: #ff4d00;
+    border-radius: 8px
+}
+
+#list-row{
+    padding: 5px 20px;
+    column-gap: 1px;
+}
+
+.list{
+    color: #cac6c0;
+    font-weight: bold;
+    font-size: 20px;
+    font-family: Montserrat;
+}
+
+.Completed_{
+    color: #ff4d00;
+    font-weight: bold;
+    font-size: 20px;
+    font-family: Montserrat;
+}
+
+
+#com-row {
+    margin-top: 30px;
+    margin-bottom: 0px;
+    padding: 0px 20px
+}
+
+#completed-row {
+    margin-top: 0;
+    margin-bottom: 5px;
+    padding: 0px 20px
+}

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>To Do List</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}"
+    />
+
+    <link
+        rel="icon"
+        type="image/x-icon"
+        href="{{ url_for('static', filename='assets/Top.png') }}"
+        />
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+        crossorigin="anonymous"
+    >
+</head>
+<body>
+    <div class="container">
+        <div id="heading-row" class="row">
+            <div class="col-sm-12 col-md-4 col-lg-2">
+                <span class="company">
+                    BrainStrom
+                </span>
+            </div>
+            <div class="col-sm-12 col-md-4 col-lg-2">
+                <span class="heading">
+                    To Do List
+                </span>
+            </div>
+        </div>
+
+        <div id="row1" class="row">
+            <div class="col-auto">
+                <span class="my-list">
+                    My to-do list {{ today_date }}
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div id="text-row" class="row">
+            <div class="col-auto">
+                <form action="/add" method="post">
+                    <input class="inp-txt" type="text" placeholder="Type Here" name="todo">
+                    <button class="add-btn" type="submit">Add</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        {% for user in result %}
+            <div id="list-row" class="row">
+                <div class="col-sm-6 col-md-5 col-lg-3">
+                    <span class="list">
+                        {{ user.todo }}
+                    </span>
+                </div>
+                <div class="col-sm-3 col-md-2 col-lg-1">
+                    <span class="list-delete">
+                        <a href="{{ url_for('delete_task_user', id=user.id) }}">✘</a>
+                    </span>
+                </div>
+                <div class="col-sm-3 col-md-2 col-lg-1">
+                    <span class="list-complete">
+                        <a href="{{ url_for('update_task', id=user.id) }}">✔</a>
+                    </span>
+                </div>
+            </div>
+        {% endfor %}
+    </div>
+
+    <div class="container">
+        <div id="com-row" class="row">
+            <label class="Completed_">
+                Complected
+            </label>
+        </div>
+        {% for u in c_result %}
+            <div id="completed-row" class="row">
+                <div class="col-sm-6 col-md-5 col-lg-3">
+                    <span class="list">
+                        {{ u.completed }}
+                    </span>
+                </div>
+                <div class="col-sm-3 col-md-2 col-lg-1">
+                    <span class="list-delete-completed">
+                        <a href="{{ url_for('delete_task_completed', id=u.id) }}">✘</a>
+                    </span>
+                </div>
+            </div>
+        {% endfor %}
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+</body>
+</html>
